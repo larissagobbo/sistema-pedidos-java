@@ -1,14 +1,14 @@
 package app;
 
 import dao.ProdutoDAO;
-import model.Produto;
 
 public class Programa {
-	
-	public static void main(String[]args) {
-		ProdutoDAO dao = new ProdutoDAO();
-		for (Produto p : dao.listarTodos()) {
-			System.out.println(p);
-		}
-	}
+
+    public static void main(String[] args) {
+        ProdutoDAO dao = new ProdutoDAO();
+
+        System.out.println("Antes: " + dao.buscarPorId(6));
+        dao.deletar(6);
+        System.out.println("Depois: " + dao.buscarPorId(6));
+    }
 }

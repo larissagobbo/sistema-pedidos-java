@@ -48,7 +48,7 @@ Os scripts ficam na pasta `database/`:
 ```
 src/
 ├── app/    -> classe principal (Programa)
-├── dao/    -> acesso ao banco (ClienteDAO)
+├── dao/    -> acesso ao banco (ClienteDAO e ProdutoDAO)
 ├── db/     -> conexão com o banco (ConexaoBanco)
 └── model/  -> Cliente, Produto, Pedido e ItemPedido
 database/   -> scripts SQL
@@ -71,7 +71,8 @@ senha=SUA_SENHA
 
 ## 🌱 Próximos passos
 
--  [x] CRUD de clientes com ClienteDAO
+- [x] CRUD de clientes com ClienteDAO
+- [x] CRUD de produtos com ProdutoDAO
 - [ ] Cadastro de pedidos com itens
 - [ ] Migração para Spring Boot e JPA
 
